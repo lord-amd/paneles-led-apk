@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "0.4.1",
-  "file": "Paneles-LED-0.4.1.apk",
-  "sha256": "bce17e13394858f10d62d5bf45cbf93cbf2e6da9365485d48e22917d8ac5aea1",
-  "notes": "Tocá el número de versión para buscar actualizaciones."
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "file": "Paneles-LED-0.5.0.apk",
+  "sha256": "d71172841b49983bbfc89c63b07e94efe010ff138add147f6927e4dff1c1ce11",
+  "notes": "Elegí qué se ve en cada panel: los dos juntos, panel 1 o panel 2."
 }
