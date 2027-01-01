@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0",
-  "file": "Paneles-LED-0.4.0.apk",
-  "sha256": "2e08f2d88b4b81eff83e8d2e258d5b382e9eec6f2bd170f4c0779cda3e6f2552",
-  "notes": "Luces rojas que van y vienen, en un panel o en los dos."
+  "versionCode": 5,
+  "versionName": "0.4.1",
+  "file": "Paneles-LED-0.4.1.apk",
+  "sha256": "bce17e13394858f10d62d5bf45cbf93cbf2e6da9365485d48e22917d8ac5aea1",
+  "notes": "Tocá el número de versión para buscar actualizaciones."
 }
